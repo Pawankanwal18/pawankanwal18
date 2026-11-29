@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.png" width="100%" alt="Pawan Kanwal — AI Engineering and Full Stack Development" />
+  <img src="https://raw.githubusercontent.com/ShubhamSinghRawat10/ShubhamSinghRawat10/main/epicRoom.gif" width="100%" alt="Animated room banner" />
 
   <h1>👋 Hey, I'm Pawan Kanwal</h1>
 
