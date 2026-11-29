@@ -1,197 +1,93 @@
-<img align="center" alt="Banner" src="https://camo.githubusercontent.com/78922651aba18e8f616b4201758c38de758a605834745e36db62458582240808/68747470733a2f2f69696c692e696f2f3376646d5278312e676966"/>
-<h1 align="left">
 <div align="center">
+  <img src="https://camo.githubusercontent.com/78922651aba18e8f616b4201758c38de758a605834745e36db62458582240808/68747470733a2f2f69696c692e696f2f3376646d5278312e676966" width="100%" alt="Pawan Kanwal's profile banner" />
 
-# 👋 Hey, I'm Pawan Kanwal 
+  <h1>Hey, I'm Pawan Kanwal 👋</h1>
 
+  <p><strong>Full Stack Developer · Aspiring AI Engineer · B.Tech Student</strong></p>
 
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=1200&amp;color=00B8D4&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+AI+%26+Full+Stack+Projects;Practicing+DSA+%26+System+Design;Exploring+Generative+AI+%26+AWS" alt="Building AI and full stack projects, practicing DSA and system design, and exploring generative AI and AWS" />
 
+  <p>
+    <a href="https://github.com/Pawankanwal18?tab=followers"><img src="https://img.shields.io/github/followers/Pawankanwal18?style=for-the-badge&amp;label=Followers" alt="GitHub followers" /></a>
+    <a href="https://github.com/Pawankanwal18?tab=repositories"><img src="https://img.shields.io/github/stars/Pawankanwal18?style=for-the-badge&amp;label=Stars" alt="GitHub stars" /></a>
+    <img src="https://komarev.com/ghpvc/?username=Pawankanwal18&amp;label=Profile%20Views&amp;color=blueviolet&amp;style=for-the-badge" alt="Profile views" />
+  </p>
 
-### 🤖 AI Engineer in Progress | 💻 Full Stack Developer | 🧠 Problem Solver
+  <p>
+    <a href="#featured-projects">Projects</a> ·
+    <a href="#tech-stack">Tech Stack</a> ·
+    <a href="#github-activity">GitHub Activity</a> ·
+    <a href="#connect">Connect</a>
+  </p>
+</div>
+
+## About Me
+
+I'm a B.Tech student and full stack developer working toward a career in AI engineering. I enjoy building web applications, exploring how AI can solve practical problems, and practicing data structures and algorithms.
+
+I'm currently learning **AI and machine learning, MERN, Next.js, and AWS**.
+
+## Featured Projects
+
+| Project | What it covers |
+| --- | --- |
+| **AI Exam Predictor** | An AI project that aims to predict which exam questions are likely to be important. |
+| **Portfolio** | A personal portfolio built with React and TypeScript. |
+| **React Projects** | Practice projects built with React and JavaScript. |
+| **JavaScript Projects** | Small projects for practicing core JavaScript concepts. |
+
+[Browse my GitHub repositories ↗](https://github.com/Pawankanwal18?tab=repositories)
+
+## Tech Stack
+
+| Area | Technologies |
+| --- | --- |
+| **Programming** | C++, C, Python, JavaScript |
+| **Frontend** | HTML, CSS, React, Tailwind CSS |
+| **Backend** | Node.js |
+| **Databases** | MongoDB, MySQL |
+| **Tools** | Git, GitHub, VS Code |
+
+## Learning Roadmap
+
+<details open>
+  <summary><strong>AI and machine learning</strong></summary>
+
+- Python for AI and machine learning fundamentals
+- Generative AI and large language models (LLMs)
+- Retrieval-augmented generation (RAG) and vector databases
+- AI agents
+
+</details>
+
+<details>
+  <summary><strong>Full stack development and cloud</strong></summary>
+
+- Building full stack apps with MERN and exploring Next.js
+- Learning cloud deployment with AWS
+- Practicing data structures, algorithms, and system design
+
+</details>
+
+## GitHub Activity
+
+<div align="center">
+  <a href="https://github.com/Pawankanwal18">
+    <img src="https://streak-stats.demolab.com?user=Pawankanwal18&amp;theme=tokyonight&amp;hide_border=true" alt="Pawan Kanwal's GitHub contribution streak" />
+  </a>
+
+  <br />
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pawankanwal18&amp;theme=tokyo-night&amp;hide_border=true" width="100%" alt="Pawan Kanwal's GitHub contribution activity graph" />
+</div>
+
+## Connect
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Pawankanwal18&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/Pawankanwal18?style=for-the-badge&label=Followers" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/Pawankanwal18?style=for-the-badge&label=Stars" alt="Stars"/>
+  <a href="https://www.linkedin.com/in/pawan-kanwal-b29bb0321/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect with Pawan on LinkedIn" /></a>
+  <a href="mailto:kanwalpawan72@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Pawan" /></a>
 </p>
 
-</div>
-
----
-
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=AI+%26+Full+Stack+Developer;Building+Real-World+AI+Applications;Learning+DSA+%26+System+Design;Turning+Ideas+Into+Projects;Future+AI+Engineer+%F0%9F%9A%80" alt="Typing SVG"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=100&amp;section=footer&amp;theme=tokyonight" width="100%" alt="" />
 </div>
-
---- 
-
-## 🚀 About Me
-
-```text
-💻 Full Stack Developer
-🤖 Aspiring AI Engineer
-🎓 B.Tech Student
-🧠 DSA & Problem Solving Enthusiast
-🌱 Currently learning AI, MERN, Next.js & AWS
-🚀 Building practical and real-world projects
-🎯 Goal: Become a strong AI Engineer 
-```
-
-I enjoy building applications that combine **Artificial Intelligence, software engineering, and modern web technologies**.
-
-I'm continuously learning, building projects, solving problems, and improving my development skills.
-
----
-
-## 🛠️ Tech Stack
-
-### 👨‍💻 Programming Languages
-
-<p align="left">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="45" alt="C++"/>
-<img width="12"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45" alt="Python"/>
-<img width="12"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45" alt="JavaScript"/>
-<img width="12"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="45" alt="C"/>
-
-</p>
-
-### 🌐 Web Development
-
-
-<p align="left">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="45" alt="HTML5"/>
-<img width="12"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="45" alt="CSS3"/>
-<img width="12"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="45" alt="React"/>
-<img width="12"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="45" alt="Node.js"/>
-<img width="12"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="45" alt="Tailwind CSS"/>
-
-</p>
-
-### 🗄️ Databases & Tools
-
-<p align="left">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="45" alt="MongoDB"/>
-<img width="12"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="45" alt="MySQL"/>
-<img width="12"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45" alt="Git"/>
-<img width="12"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="45" alt="GitHub"/>
-<img width="12"/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="45" alt="VS Code"/>
-
-</p>
-
----
-
-# 🤖 AI & Machine Learning
-
-Currently exploring:
-
-* 🧠 Artificial Intelligence
-* 🤖 Machine Learning
-* 🔗 Generative AI
-* 📚 Large Language Models
-* 🔍 RAG
-* 🗃️ Vector Databases
-* 🧩 AI Agents
-* 🐍 Python for AI
-* ☁️ AWS & Cloud Deployment
-
----
-
-# 🚀 Featured Projects
-
-### 🤖 AI Projects
-
-| Project               | Description                                            |
-| --------------------- | ------------------------------------------------------ |
-| 🧠 AI Exam Predictor  | AI-based system that predicts important exam questions |
-          
-
-### 🌐 Full Stack Projects
-
-| Project                | Technologies       |
-| ---------------------- | ------------------ |
-| 🌐 Portfolio           | React / TypeScript |
-| ⚛️ React Projects      | React / JavaScript |
-| 🟨 JavaScript Projects | JavaScript         |
-  
-
-> More projects are currently under development 🚀
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Pawankanwal18&theme=tokyonight&hide_border=false" height="180" alt="GitHub Streak"/>
-
-</div>
-
----
-
-# 💻 My GitHub Journey
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pawankanwal18&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
-
-</div>
-
----
-
-
-
----
-
-# 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/pawan-kanwal-b29bb0321/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-</a>
-
-<a href="mailto:[kanwalpawan72@gmail.com](mailto:kanwalpawan72@gmail.com)">
-<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 "Code. Learn. Build. Repeat."
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&theme=tokyonight"/>
-
-</div>
-add this image with in this code
